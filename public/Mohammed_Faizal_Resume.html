@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Faizal - Resume</title>
+  <style>
+    :root {
+      --primary-color: #302e4d;
+      --secondary-color: #ec1839;
+      --text-color: #333333;
+      --light-text: #666666;
+      --border-color: #dddddd;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text-color);
+      line-height: 1.5;
+      padding: 40px;
+      background-color: #f9f9f9;
+    }
+
+    .resume-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 50px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+      border-radius: 8px;
+      position: relative;
+    }
+
+    .print-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: var(--secondary-color);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .print-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    header {
+      border-bottom: 2px solid var(--secondary-color);
+      padding-bottom: 20px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: var(--primary-color);
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: var(--secondary-color);
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px 25px;
+      font-size: 14px;
+      color: var(--light-text);
+    }
+
+    .contact-info span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: var(--primary-color);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 5px;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 14px;
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+
+    ul {
+      list-style-type: none;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 30px;
+      font-size: 14px;
+    }
+
+    .skill-category strong {
+      color: var(--primary-color);
+    }
+
+    .job, .project {
+      margin-bottom: 15px;
+    }
+
+    .job-header, .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+
+    .job-title, .project-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .job-meta, .project-meta {
+      font-size: 13px;
+      color: var(--light-text);
+      font-style: italic;
+    }
+
+    .bullet-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-top: 5px;
+      font-size: 13.5px;
+    }
+
+    .bullet-list li {
+      margin-bottom: 5px;
+      text-align: justify;
+    }
+
+    .education-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .education-title {
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    @media print {
+      body {
+        background-color: #ffffff;
+        padding: 0;
+      }
+
+      .resume-container {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .print-btn {
+        display: none;
+      }
+      
+      @page {
+        size: A4;
+        margin: 20mm 15mm 20mm 15mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+
+    <header>
+      <h1>Mohammed Faizal</h1>
+      <div class="subtitle">Backend Developer | Full Stack Developer</div>
+      <div class="contact-info">
+        <span>📍 Coimbatore, Tamil Nadu</span>
+        <span>📞 9787906272</span>
+        <span>✉️ faizalmohammed9787@gmail.com</span>
+        <span>🔗 github.com/mohammed-faizal</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Backend Developer with 6+ months of hands-on experience building REST APIs and managing databases at a service-based startup. Skilled in Express.js, Fastify, PostgreSQL, and Firebase, with proven ability to independently own backend modules and resolve API integration issues in collaboration with frontend teams. Currently expanding into full stack development with React, backed by an MERN Stack certification and self-directed project work.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <strong>Backend (Hands-on):</strong> Express.js, Fastify, REST API Design, Authentication & Authorization
+        </div>
+        <div class="skill-category">
+          <strong>Databases:</strong> PostgreSQL, Firebase
+        </div>
+        <div class="skill-category">
+          <strong>Frontend:</strong> React, HTML5, CSS3, JavaScript (ES6+)
+        </div>
+        <div class="skill-category">
+          <strong>Familiar / Certified:</strong> Node.js, MongoDB (MERN Stack Certification)
+        </div>
+        <div class="skill-category">
+          <strong>Exploring:</strong> n8n (workflow automation), Webhooks
+        </div>
+        <div class="skill-category">
+          <strong>Core Strengths:</strong> API debugging & error resolution, cross-team collaboration, fast learner
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-header">
+          <span class="job-title">Backend Developer — Intern</span>
+          <span class="job-meta">Codeflix (Service-based Startup) | Dec 2025 – Present</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Developed and maintained REST APIs using Express.js and Fastify, independently delivering the authentication module.</li>
+          <li>Designed and optimized PostgreSQL and Firebase database tables, supporting scalable backend architecture and reliable data management.</li>
+          <li>Diagnosed and resolved API integration issues, restoring application functionality and reducing frontend development blockers through HTTP debugging, server logs, and validation fixes.</li>
+          <li>Collaborated with a backend team to deliver the project on time and ensuring successful code reviews, testing, and deployment.</li>
+          <li>Participated in feature enhancements and bug fixes, improving application stability and supporting sprint-based development.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <div class="project-header">
+          <span class="project-title">Code6yx — Startup Backend Platform</span>
+          <span class="project-meta">Team backend project for Codeflix</span>
+        </div>
+        <p style="font-size: 13.5px; margin-top: 5px;">
+          Built secure REST APIs, handled database table structures and optimization, and managed authentication logic using Express.js, Fastify, PostgreSQL, and Firebase.
+        </p>
+      </div>
+      <div class="project">
+        <div class="project-header">
+          <span class="project-title">Weather App</span>
+          <span class="project-meta">Personal Project</span>
+        </div>
+        <p style="font-size: 13.5px; margin-top: 5px;">
+          Built a responsive weather application in React displaying real-time weather data for locations across India. Integrated a third-party weather API to fetch and render live weather conditions dynamically based on user-selected location.
+        </p>
+      </div>
+      <div class="project">
+        <div class="project-header">
+          <span class="project-title">Transport Management System</span>
+          <span class="project-meta">Academic Project</span>
+        </div>
+        <p style="font-size: 13.5px; margin-top: 5px;">
+          Built a web-based transport management interface using HTML, CSS, and JavaScript to manage vehicle registrations digitally. Features form validation, search filtering, and user-friendly metrics.
+        </p>
+      </div>
+    </section>
+
+    <section style="margin-bottom: 0;">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+        <div>
+          <h2>Education</h2>
+          <div class="education-item">
+            <div>
+              <span class="education-title">B.Sc. Computer Science</span><br>
+              <span style="font-size: 12.5px; color: var(--light-text);">Angappa College of Arts and Science</span>
+            </div>
+            <div style="text-align: right; font-size: 12.5px; color: var(--light-text);">
+              2022 - 2025<br>
+              CGPA: 7.0
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2>Certifications & Languages</h2>
+          <p style="font-size: 13.5px; margin-bottom: 5px;">
+            <strong>MERN Stack Development:</strong> Simplar Academy
+          </p>
+          <p style="font-size: 13.5px;">
+            <strong>Languages:</strong> Tamil (Native), English (Professional)
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
