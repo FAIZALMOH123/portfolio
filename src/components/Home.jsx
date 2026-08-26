@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import heroImg from '../assets/hero.jpg';
+import heroImg from '../assets/FaizalProfilePhoto.png';
 
 const TypingEffect = ({ strings, typeSpeed = 100, backSpeed = 60, delay = 2000 }) => {
   const [text, setText] = useState('');
@@ -47,8 +47,8 @@ const Home = ({ isActive, isBack, onNavigate, mobileNavOpen }) => {
   ];
 
   return (
-    <section 
-      className={`home section ${isActive ? 'active' : ''} ${isBack ? 'back-section' : ''} ${mobileNavOpen ? 'open' : ''}`} 
+    <section
+      className={`home section ${isActive ? "active" : ""} ${isBack ? "back-section" : ""} ${mobileNavOpen ? "open" : ""}`}
       id="home"
     >
       <div className="container">
@@ -61,22 +61,28 @@ const Home = ({ isActive, isBack, onNavigate, mobileNavOpen }) => {
               I'm a <TypingEffect strings={professions} />
             </h3>
             <p>
-              Backend Developer with 6+ months of hands-on experience building REST APIs and managing databases at a service-based startup. Skilled in Express.js, Fastify, PostgreSQL, and Firebase, with proven ability to independently own backend modules and resolve API integration issues in collaboration with frontend teams. Currently expanding into full stack development with React, backed by an MERN Stack certification and self-directed project work.
+              Backend Developer with 6+ months of hands-on experience building
+              REST APIs and managing databases at a service-based startup.
+              Skilled in Express.js, Fastify, PostgreSQL, and Firebase, with
+              proven ability to independently own backend modules and resolve
+              API integration issues in collaboration with frontend teams.
+              Currently expanding into full stack development with React, backed
+              by an MERN Stack certification and self-directed project work.
             </p>
-            <div style={{ display: 'flex', gap: '15px' }}>
-              <a 
-                href="/Mohammed_Faizal_Resume.docx" 
-                download="Mohammed_Faizal_Resume.docx" 
+            <div style={{ display: "flex", gap: "15px" }}>
+              <a
+                href="/Mohammed_Faizal_Resume.docx"
+                download="Mohammed_Faizal_Resume.docx"
                 className="btn"
               >
                 Download CV
               </a>
-              <a 
-                href="#contact" 
-                className="btn" 
+              <a
+                href="#contact"
+                className="btn"
                 onClick={(e) => {
                   e.preventDefault();
-                  onNavigate('contact');
+                  onNavigate("contact");
                 }}
               >
                 Contact Me
@@ -87,7 +93,7 @@ const Home = ({ isActive, isBack, onNavigate, mobileNavOpen }) => {
             <img src={heroImg} alt="Mohammed Faizal Hero" />
           </div>
         </div>
-      </div>  
+      </div>
     </section>
   );
 };
